@@ -1,0 +1,40 @@
+# Data & Dataset
+data/
+*.tar.gz
+*.zip
+*.bin
+*.pt
+!*.pth
+!*_recovered.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Dashboard/Frontend
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.DS_Store
+
+# Logs & Debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+.idea/
+.vscode/
+dashboard_data.json
+
+# Build & System
+build/
+dist/
+*.png
+*.jpg
+!test_sample.jpg
+
+# Artifacts
+.gemini/
